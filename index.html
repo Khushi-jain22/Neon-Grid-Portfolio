@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Grid Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="grid-header">
+    <div class="header-inner">
+      <a class="logo" href="#hero">Neon Grid</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label class="nav-toggle-label" for="nav-toggle">
+        <span></span>
+      </label>
+      <nav class="primary-nav">
+        <a href="#hero">Home</a>
+        <a href="#work">Data Logs</a>
+        <a href="#contact">Transmission</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-grid">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-console">
+          <p class="signal">SYSTEM ONLINE</p>
+          <h1>Neon Voyager</h1>
+          <p class="role">FULL-STACK ARCHITECT</p>
+          <p class="subtext">
+            Designing resilient architectures, building immersive interfaces, and keeping the neon pulse
+            of innovation steady across every layer of the stack.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#work">Access Data Logs</a>
+            <a class="btn secondary" href="#contact">Initialize Transmission</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <header>
+        <h2>About the Architect</h2>
+        <p>Mission Brief</p>
+      </header>
+      <p>
+        I’m Neon Voyager,an engineer who fuses React, TypeScript, and cloud pipelines to keep immersive systems online. I design resilient APIs, automate deployments, and craft neon-grade interfaces that stay sharp under mission-critical traffic.
+      </p>
+    </section>
+
+    <section id="work" class="panel">
+      <header>
+        <h2>Data Logs</h2>
+        <p>Projects & System Reports</p>
+      </header>
+      <div class="log-grid">
+        <article class="log-card">
+          <div class="log-frame">
+            <span class="log-label">Log Title</span>
+            <h3>Pulse Nexus Dashboard</h3>
+            <span class="log-label">Status Report</span>
+            <p>
+             Control room for smart devices. Shows live data, alerts the team fast, and keeps fleets running smoothly.
+            </p>
+            <a class="btn tertiary" href="#" aria-label="View more about Pulse Nexus Dashboard">View Log</a>
+          </div>
+        </article>
+        <article class="log-card">
+          <div class="log-frame">
+            <span class="log-label">Log Title</span>
+            <h3>Ion Trail Tracker</h3>
+            <span class="log-label">Status Report</span>
+            <p>
+             Map that follows delivery vans in real time. Shows delays, suggests faster routes, and keeps customers updated.
+            </p>
+            <a class="btn tertiary" href="#" aria-label="View more about Ion Trail Tracker">View Log</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <header>
+        <h2>Transmission</h2>
+        <p>Secure Data Uplink</p>
+      </header>
+      <p>Authenticate with your credentials and dispatch mission details through the encrypted conduit.</p>
+      <form id="transmission-form" class="transmission-form" novalidate>
+        <label class="control" for="agentName">
+          <span class="terminal-label">Agent Name</span>
+          <input type="text" id="agentName" name="agentName" class="terminal-input" placeholder="Enter designation" required>
+        </label>
+        <label class="control" for="agentEmail">
+          <span class="terminal-label">Encrypted Channel</span>
+          <input type="email" id="agentEmail" name="agentEmail" class="terminal-input" placeholder="protocol@domain.io" required>
+        </label>
+        <label class="control" for="agentMessage">
+          <span class="terminal-label">Message Payload</span>
+          <textarea id="agentMessage" name="agentMessage" class="terminal-input" rows="5" placeholder="Mission parameters, intel, or collaboration signals..." required></textarea>
+        </label>
+        <button type="submit" class="btn primary transmit">Initiate Secure Transmission</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="grid-footer">
+    <p>&copy; <span id="year"></span> Neon Voyager. All systems monitored.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
